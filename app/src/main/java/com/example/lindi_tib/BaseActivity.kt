@@ -11,6 +11,7 @@ import com.example.lindi_tib.Home.HomeFragment
 import com.example.lindi_tib.Message.MessageFragment
 import com.example.lindi_tib.More.MoreFragment
 import com.example.lindi_tib.Note.NotesFragment
+import com.example.lindi_tib.buku.BukuFragment
 import com.example.lindi_tib.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -46,6 +47,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.note -> {
                     replaceFragment(NotesFragment())
+                    true
+                }
+                R.id.buku -> {
+                    replaceFragment(BukuFragment())
                     true
                 }
                 else -> false
